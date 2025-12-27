@@ -1,0 +1,48 @@
+Insights from Titanic EDA Plots
+1️⃣ Survival by Sex (Bar Chart)
+
+Females had a dramatically higher survival rate than males.
+
+This strongly suggests a gender-based evacuation priority during the disaster.
+
+Sex is one of the most influential predictors of survival.
+
+2️⃣ Survival by Passenger Class (Bar Chart)
+
+First-class passengers survived at much higher rates than second and third class.
+
+This indicates that socio-economic status significantly influenced survival.
+
+Better cabin locations and faster lifeboat access likely played a role.
+
+3️⃣ Survival by Age Group (Bar Chart)
+
+Children showed higher survival rates compared to adults.
+
+Survival decreases as age increases, especially among seniors.
+
+Supports the “women and children first” rescue policy.
+
+4️⃣ Age Distribution vs Survival (Violin Plot)
+
+Survivors tend to be younger on average than non-survivors.
+
+Older passengers show a wider age spread among non-survivors.
+
+Age has a moderate but noticeable impact on survival probability.
+
+5️⃣ Fare vs Survival (Boxplot)
+
+Survivors generally paid higher ticket fares.
+
+Higher fare values are associated with better survival chances.
+
+Fare indirectly captures passenger class and cabin location effects.
+
+🔍 Overall Key Takeaways
+
+Sex and Passenger Class are the strongest survival indicators
+
+Age and Fare provide additional predictive power
+
+Survival outcomes were not random, but influenced by social and economic factors
